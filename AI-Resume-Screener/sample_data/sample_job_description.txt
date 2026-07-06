@@ -1,0 +1,20 @@
+Job Title: Senior Python Developer
+
+We are looking for an experienced Python Developer to join our AI/ML team.
+
+Requirements:
+- 3+ years of Python development experience
+- Strong knowledge of machine learning frameworks (scikit-learn, TensorFlow, PyTorch)
+- Experience with NLP and text processing
+- Proficiency in REST API development using Flask or FastAPI
+- Familiarity with SQL and NoSQL databases (PostgreSQL, MongoDB)
+- Experience with Docker and cloud platforms (AWS, GCP)
+- Strong understanding of data structures and algorithms
+- Experience with pandas, numpy, and data visualization tools
+- Version control with Git
+- Good communication and teamwork skills
+
+Nice to have:
+- Experience with React or other frontend frameworks
+- Knowledge of CI/CD pipelines
+- Contributions to open-source projects
